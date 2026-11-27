@@ -1,0 +1,12 @@
+{
+  "title": "하루 1%",
+  "lang": "ko",
+  "audio": true,
+  "hud": true,
+  "fonts": {
+    "sans":   {"family": "Deck Sans",  "src": "@skill/fonts/PretendardVariable.ttf", "weight": "45 930"},
+    "serif":  {"family": "Deck Serif", "src": "system:Noto Serif CJK KR:Regular", "weight": "400"},
+    "mono":   {"family": "Deck Mono",  "src": "system:DejaVu Sans Mono", "weight": "400"},
+    "boring": {"family": "Malgun Gothic"}
+  }
+}

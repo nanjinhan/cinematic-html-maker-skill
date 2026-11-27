@@ -1,0 +1,7 @@
+{
+  "name": "cinematic-deck",
+  "version": "0.1.0",
+  "description": "Cinematic, real-time rendered presentations as one offline HTML file: every slide is a live WebGL2 scene with click-by-click beats, shader transitions, film-style grading, animated Korean/Latin type, speaker notes and presenter tools.",
+  "keywords": ["presentation", "slides", "webgl", "cinematic", "shader", "3d", "발표자료", "시네마틱"],
+  "license": "MIT"
+}
